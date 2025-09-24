@@ -3,8 +3,6 @@
 Welcome to the **community wiki** for the **VTX-200 Wind Tunnel Web App**.  
 This wiki supplements the [official documentation](https://github.com/DanBStone/VTX_WebApp_Manual) and provides a space for user-contributed guides, notes, and resources.
 
----
-
 ## 📖 What’s in the Wiki?
 - **Tips & Tricks** – user-discovered workflows or shortcuts.  
 - **Teaching Resources** – lesson plans, lab setups, and classroom ideas.  
@@ -12,7 +10,6 @@ This wiki supplements the [official documentation](https://github.com/DanBStone/
 - **Advanced Use Cases** – setups beyond the basics (e.g., custom rigs, additional sensors).  
 - **Troubleshooting Stories** – solutions to rare or user-specific issues.  
 
----
 
 ## 📘 Official Docs vs. Wiki
 - **Official Docs (README & `/docs/`)** – maintained by Simteq, versioned, and synced with releases.  
@@ -21,7 +18,6 @@ This wiki supplements the [official documentation](https://github.com/DanBStone/
 For official usage instructions and troubleshooting steps, see:  
 👉 [Official Manual](https://github.com/DanBStone/VTX_WebApp_Manual)
 
----
 
 ## 🛠 How to Contribute
 1. Navigate to the wiki page you want to edit.  
@@ -29,7 +25,6 @@ For official usage instructions and troubleshooting steps, see:
 3. Keep your contributions clear, concise, and user-focused.  
 4. Please avoid proprietary code or internal engineering details.  
 
----
 
 ## 📢 Community Guidelines
 - Be respectful and constructive.  
@@ -37,13 +32,8 @@ For official usage instructions and troubleshooting steps, see:
 - Cite sources or references if you include data or third-party content.  
 - For official support, contact **info@simteq.co.za**.  
 
----
-
 ## 🔗 Quick Links
 - [Official Manual (GitHub Repo)](https://github.com/DanBStone/VTX_WebApp_Manual)  
 - [Report a Bug (Issues)](https://github.com/DanBStone/VTX_WebApp_Manual/issues)  
 - [Join the Conversation (Discussions)](https://github.com/DanBStone/VTX_WebApp_Manual/discussions)  
 
----
-
-✨ *This wiki is a living resource. Contributions are welcome!*  
